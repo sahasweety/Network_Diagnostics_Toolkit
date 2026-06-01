@@ -1,0 +1,296 @@
+2026-06-02 01:17:10,616 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -c 4 -W 2.0 google.com
+2026-06-02 01:17:10,618 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+PING google.com (142.250.190.46) 56(84) bytes of data.
+64 bytes from 142.250.190.46: icmp_seq=1 ttl=118 time=12.1 ms
+
+--- google.com ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3004ms
+rtt min/avg/max/mdev = 12.102/13.401/15.221/1.020 ms
+
+2026-06-02 01:17:10,629 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -n 4 -w 2000 google.com
+2026-06-02 01:17:10,630 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+Pinging google.com [142.250.190.46] with 32 bytes of data:
+Reply from 142.250.190.46: bytes=32 time=13ms TTL=118
+
+Ping statistics for 142.250.190.46:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 12ms, Maximum = 15ms, Average = 13ms
+
+2026-06-02 01:23:12,359 - network_toolkit - DEBUG - database.py:96 - SQLite Database initialized successfully at: database/diagnostics.db
+2026-06-02 01:23:21,920 - network_toolkit - DEBUG - database.py:96 - SQLite Database initialized successfully at: database/diagnostics.db
+2026-06-02 01:23:51,177 - network_toolkit - DEBUG - database.py:96 - SQLite Database initialized successfully at: database/diagnostics.db
+2026-06-02 01:23:51,301 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -n 4 -w 2000 google.com
+2026-06-02 01:23:54,561 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+Pinging google.com [192.178.174.101] with 32 bytes of data:
+Reply from 192.178.174.101: bytes=32 time=7ms TTL=114
+Reply from 192.178.174.101: bytes=32 time=6ms TTL=114
+Reply from 192.178.174.101: bytes=32 time=7ms TTL=114
+Reply from 192.178.174.101: bytes=32 time=185ms TTL=114
+
+Ping statistics for 192.178.174.101:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 6ms, Maximum = 185ms, Average = 51ms
+
+2026-06-02 01:24:03,765 - network_toolkit - DEBUG - database.py:96 - SQLite Database initialized successfully at: database/diagnostics.db
+2026-06-02 01:24:18,089 - network_toolkit - DEBUG - database.py:96 - SQLite Database initialized successfully at: database/diagnostics.db
+2026-06-02 01:24:25,677 - network_toolkit - DEBUG - database.py:96 - SQLite Database initialized successfully at: database/diagnostics.db
+2026-06-02 01:24:25,689 - network_toolkit - INFO - port_scanner.py:95 - Starting port scan on google.com for 13 ports...
+2026-06-02 01:24:25,724 - network_toolkit - DEBUG - port_scanner.py:101 - Resolved google.com to 192.178.174.101 for port scanning
+2026-06-02 01:24:27,248 - network_toolkit - INFO - port_scanner.py:125 - Port scan complete. Found 2 open ports.
+2026-06-02 01:24:33,681 - network_toolkit - DEBUG - database.py:96 - SQLite Database initialized successfully at: database/diagnostics.db
+2026-06-02 01:24:41,970 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -c 4 -W 2.0 google.com
+2026-06-02 01:24:41,971 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+PING google.com (142.250.190.46) 56(84) bytes of data.
+64 bytes from 142.250.190.46: icmp_seq=1 ttl=118 time=12.1 ms
+
+--- google.com ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3004ms
+rtt min/avg/max/mdev = 12.102/13.401/15.221/1.020 ms
+
+2026-06-02 01:24:41,975 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -n 4 -w 2000 google.com
+2026-06-02 01:24:41,975 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+Pinging google.com [142.250.190.46] with 32 bytes of data:
+Reply from 142.250.190.46: bytes=32 time=13ms TTL=118
+
+Ping statistics for 142.250.190.46:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 12ms, Maximum = 15ms, Average = 13ms
+
+2026-06-02 01:25:32,267 - network_toolkit - DEBUG - database.py:96 - SQLite Database initialized successfully at: database/diagnostics.db
+2026-06-02 01:25:49,942 - network_toolkit - DEBUG - database.py:96 - SQLite Database initialized successfully at: database/diagnostics.db
+2026-06-02 01:25:50,234 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -n 1 -w 1000 google.com
+2026-06-02 01:25:50,276 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+Pinging google.com [192.178.174.101] with 32 bytes of data:
+Reply from 192.178.174.101: bytes=32 time=3ms TTL=114
+
+Ping statistics for 192.178.174.101:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 3ms, Maximum = 3ms, Average = 3ms
+
+2026-06-02 01:25:59,725 - network_toolkit - DEBUG - database.py:96 - SQLite Database initialized successfully at: database/diagnostics.db
+2026-06-02 01:25:59,891 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -n 1 -w 1000 google.com
+2026-06-02 01:25:59,922 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+Pinging google.com [192.178.174.101] with 32 bytes of data:
+Reply from 192.178.174.101: bytes=32 time=6ms TTL=114
+
+Ping statistics for 192.178.174.101:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 6ms, Maximum = 6ms, Average = 6ms
+
+2026-06-02 01:27:28,147 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -c 4 -W 2.0 google.com
+2026-06-02 01:27:28,147 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+PING google.com (142.250.190.46) 56(84) bytes of data.
+64 bytes from 142.250.190.46: icmp_seq=1 ttl=118 time=12.1 ms
+
+--- google.com ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3004ms
+rtt min/avg/max/mdev = 12.102/13.401/15.221/1.020 ms
+
+2026-06-02 01:27:28,154 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -n 4 -w 2000 google.com
+2026-06-02 01:27:28,154 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+Pinging google.com [142.250.190.46] with 32 bytes of data:
+Reply from 142.250.190.46: bytes=32 time=13ms TTL=118
+
+Ping statistics for 142.250.190.46:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 12ms, Maximum = 15ms, Average = 13ms
+
+2026-06-02 01:27:35,693 - network_toolkit - DEBUG - database.py:96 - SQLite Database initialized successfully at: database/diagnostics.db
+2026-06-02 01:27:35,945 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -n 1 -w 1000 google.com
+2026-06-02 01:27:35,994 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+Pinging google.com [192.178.174.102] with 32 bytes of data:
+Reply from 192.178.174.102: bytes=32 time=4ms TTL=114
+
+Ping statistics for 192.178.174.102:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 4ms, Maximum = 4ms, Average = 4ms
+
+2026-06-02 01:27:38,109 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -n 1 -w 1000 google.com
+2026-06-02 01:27:38,133 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+Pinging google.com [192.178.174.102] with 32 bytes of data:
+Reply from 192.178.174.102: bytes=32 time=4ms TTL=114
+
+Ping statistics for 192.178.174.102:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 4ms, Maximum = 4ms, Average = 4ms
+
+2026-06-02 01:27:41,218 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -n 1 -w 1000 google.com
+2026-06-02 01:27:41,258 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+Pinging google.com [192.178.174.102] with 32 bytes of data:
+Reply from 192.178.174.102: bytes=32 time=5ms TTL=114
+
+Ping statistics for 192.178.174.102:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 5ms, Maximum = 5ms, Average = 5ms
+
+2026-06-02 01:27:44,343 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -n 1 -w 1000 google.com
+2026-06-02 01:27:44,384 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+Pinging google.com [192.178.174.102] with 32 bytes of data:
+Reply from 192.178.174.102: bytes=32 time=6ms TTL=114
+
+Ping statistics for 192.178.174.102:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 6ms, Maximum = 6ms, Average = 6ms
+
+2026-06-02 01:28:05,363 - network_toolkit - DEBUG - database.py:96 - SQLite Database initialized successfully at: database/diagnostics.db
+2026-06-02 01:28:05,831 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -n 1 -w 1000 google.com
+2026-06-02 01:28:05,864 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+Pinging google.com [192.178.174.102] with 32 bytes of data:
+Reply from 192.178.174.102: bytes=32 time=7ms TTL=114
+
+Ping statistics for 192.178.174.102:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 7ms, Maximum = 7ms, Average = 7ms
+
+2026-06-02 01:28:07,955 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -n 1 -w 1000 google.com
+2026-06-02 01:28:07,981 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+Pinging google.com [192.178.174.102] with 32 bytes of data:
+Reply from 192.178.174.102: bytes=32 time=7ms TTL=114
+
+Ping statistics for 192.178.174.102:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 7ms, Maximum = 7ms, Average = 7ms
+
+2026-06-02 01:28:10,097 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -n 1 -w 1000 google.com
+2026-06-02 01:28:10,124 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+Pinging google.com [192.178.174.102] with 32 bytes of data:
+Reply from 192.178.174.102: bytes=32 time=5ms TTL=114
+
+Ping statistics for 192.178.174.102:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 5ms, Maximum = 5ms, Average = 5ms
+
+2026-06-02 01:28:12,247 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -n 1 -w 1000 google.com
+2026-06-02 01:28:12,271 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+Pinging google.com [192.178.174.102] with 32 bytes of data:
+Reply from 192.178.174.102: bytes=32 time=4ms TTL=114
+
+Ping statistics for 192.178.174.102:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 4ms, Maximum = 4ms, Average = 4ms
+
+2026-06-02 01:28:14,384 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -n 1 -w 1000 google.com
+2026-06-02 01:28:14,412 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+Pinging google.com [192.178.174.102] with 32 bytes of data:
+Reply from 192.178.174.102: bytes=32 time=7ms TTL=114
+
+Ping statistics for 192.178.174.102:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 7ms, Maximum = 7ms, Average = 7ms
+
+2026-06-02 01:28:16,525 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -n 1 -w 1000 google.com
+2026-06-02 01:28:16,550 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+Pinging google.com [192.178.174.102] with 32 bytes of data:
+Reply from 192.178.174.102: bytes=32 time=7ms TTL=114
+
+Ping statistics for 192.178.174.102:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 7ms, Maximum = 7ms, Average = 7ms
+
+2026-06-02 01:28:18,668 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -n 1 -w 1000 google.com
+2026-06-02 01:28:18,692 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+Pinging google.com [192.178.174.102] with 32 bytes of data:
+Reply from 192.178.174.102: bytes=32 time=7ms TTL=114
+
+Ping statistics for 192.178.174.102:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 7ms, Maximum = 7ms, Average = 7ms
+
+2026-06-02 01:28:20,805 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -n 1 -w 1000 google.com
+2026-06-02 01:28:20,833 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+Pinging google.com [192.178.174.102] with 32 bytes of data:
+Reply from 192.178.174.102: bytes=32 time=4ms TTL=114
+
+Ping statistics for 192.178.174.102:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 4ms, Maximum = 4ms, Average = 4ms
+
+2026-06-02 01:28:22,929 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -n 1 -w 1000 google.com
+2026-06-02 01:28:22,955 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+Pinging google.com [192.178.174.102] with 32 bytes of data:
+Reply from 192.178.174.102: bytes=32 time=5ms TTL=114
+
+Ping statistics for 192.178.174.102:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 5ms, Maximum = 5ms, Average = 5ms
+
+2026-06-02 01:28:25,064 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -n 1 -w 1000 google.com
+2026-06-02 01:28:25,087 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+Pinging google.com [192.178.174.102] with 32 bytes of data:
+Reply from 192.178.174.102: bytes=32 time=7ms TTL=114
+
+Ping statistics for 192.178.174.102:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 7ms, Maximum = 7ms, Average = 7ms
+
+2026-06-02 01:28:27,168 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -n 1 -w 1000 google.com
+2026-06-02 01:28:27,194 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+Pinging google.com [192.178.174.102] with 32 bytes of data:
+Reply from 192.178.174.102: bytes=32 time=11ms TTL=114
+
+Ping statistics for 192.178.174.102:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 11ms, Maximum = 11ms, Average = 11ms
+
+2026-06-02 01:28:29,310 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -n 1 -w 1000 google.com
+2026-06-02 01:28:29,337 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+Pinging google.com [192.178.174.102] with 32 bytes of data:
+Reply from 192.178.174.102: bytes=32 time=5ms TTL=114
+
+Ping statistics for 192.178.174.102:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 5ms, Maximum = 5ms, Average = 5ms
+
+2026-06-02 01:28:32,982 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -n 1 -w 1000 google.com
+2026-06-02 01:28:33,004 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+Pinging google.com [192.178.174.102] with 32 bytes of data:
+Reply from 192.178.174.102: bytes=32 time=5ms TTL=114
+
+Ping statistics for 192.178.174.102:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 5ms, Maximum = 5ms, Average = 5ms
+
+2026-06-02 01:28:35,097 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -n 1 -w 1000 google.com
+2026-06-02 01:28:35,129 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+Pinging google.com [192.178.174.102] with 32 bytes of data:
+Reply from 192.178.174.102: bytes=32 time=10ms TTL=114
+
+Ping statistics for 192.178.174.102:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 10ms, Maximum = 10ms, Average = 10ms
+
+2026-06-02 01:28:37,240 - network_toolkit - DEBUG - ping_monitor.py:35 - Running ping command: ping -n 1 -w 1000 google.com
+2026-06-02 01:28:37,262 - network_toolkit - DEBUG - ping_monitor.py:59 - Ping stdout: 
+Pinging google.com [192.178.174.102] with 32 bytes of data:
+Reply from 192.178.174.102: bytes=32 time=4ms TTL=114
+
+Ping statistics for 192.178.174.102:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 4ms, Maximum = 4ms, Average = 4ms
+
+2026-06-02 01:29:01,431 - network_toolkit - DEBUG - database.py:96 - SQLite Database initialized successfully at: database/diagnostics.db

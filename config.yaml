@@ -1,0 +1,24 @@
+# Network Diagnostics Toolkit Configuration
+
+database:
+  db_path: "database/diagnostics.db"
+
+ping:
+  default_host: "google.com"
+  packet_count: 4
+  timeout_seconds: 2.0
+  latency_alert_threshold_ms: 150.0
+  packet_loss_alert_threshold_pct: 25.0
+
+port_scanner:
+  default_ports: [21, 22, 23, 25, 53, 80, 110, 143, 443, 445, 3306, 3389, 8080]
+  timeout_seconds: 1.5
+  concurrent_scans: 100
+
+web:
+  timeout_seconds: 5.0
+  ssl_expiry_warning_days: 30
+
+alerts:
+  high_latency_threshold_ms: 150.0
+  dns_max_response_time_ms: 1000.0
